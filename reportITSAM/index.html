@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ergonomics & Usability</title>
+ <link rel="icon" type="image/png" href="Images/Logo report.png">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    color:#fff;
+    background:
+    linear-gradient(rgba(7,20,48,.92), rgba(9,36,82,.92)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/*======================
+Navigation
+=======================*/
+
+nav{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#00d4ff;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    padding:10px 18px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    background:#00d4ff;
+    color:#041b38;
+}
+
+/* Hamburger */
+
+.menu{
+    display:none;
+    flex-direction:column;
+    cursor:pointer;
+}
+
+.menu span{
+    width:30px;
+    height:3px;
+    background:white;
+    margin:4px;
+    transition:.3s;
+}
+
+/*======================
+Hero
+=======================*/
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 10%;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#00d4ff;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    color:#f2f2f2;
+}
+
+/*======================
+Sections
+=======================*/
+
+section{
+    min-height:100vh;
+    padding:120px 10%;
+}
+
+.content-box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(8px);
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 0 25px rgba(0,212,255,.25);
+}
+
+section h2{
+    color:#00d4ff;
+    margin-bottom:20px;
+    font-size:38px;
+}
+
+section p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/*======================
+Table
+=======================*/
+
+.table-img{
+    width:100%;
+    max-width:1500px;
+    display:block;
+    margin:30px auto;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,212,255,.3);
+}
+
+.flowchart-img{
+    width:100%;
+    max-width:1500px;
+    display:block;
+    margin:30px auto;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,212,255,.3);
+}
+
+.schematic-img{
+    width:100%;
+    max-width:1500px;
+    display:block;
+    margin:30px auto;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,212,255,.3);
+}
+
+/*======================
+Responsive
+=======================*/
+
+@media(max-width:768px){
+
+.menu{
+display:flex;
+}
+
+.nav-links{
+position:absolute;
+top:75px;
+left:0;
+width:100%;
+background:#061b3b;
+display:none;
+flex-direction:column;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.nav-links li{
+margin:18px 0;
+text-align:center;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Ergonomics & Usability
+</div>
+
+<ul class="nav-links" id="menuLinks">
+
+<li><a href="#overview">Overview</a></li>
+<li><a href="#table">Table</a></li>
+<li><a href="#flowchart">Flowchart</a></li>
+<li><a href="#schematic">Schematic</a></li>
+
+</ul>
+
+<div class="menu" onclick="toggleMenu()">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<header class="hero" id="overview">
+
+<div class="hero-content">
+
+<h1>Overview</h1>
+
+<p>
+Ergonomics and usability focus on designing systems, devices, and workspaces that improve comfort, efficiency, safety, and user satisfaction. Proper ergonomic practices reduce fatigue and injuries while enhancing productivity and overall user experience.
+</p>
+
+</div>
+
+</header>
+
+<!-- Table -->
+
+<section id="table">
+
+<div class="content-box">
+
+<h2>Table Comparison: Desktop (System Unit) vs Laptop</h2>
+
+<a href="table.png" target="_blank">
+    <img src="Images/Table report.png"
+         alt="Desktop vs Laptop Table Comparison"
+         class="table-img">
+</a>
+
+</div>
+
+</section>
+
+<!-- Flowchart -->
+
+<section id="flowchart">
+
+<div class="content-box">
+
+<h2>Flowchart: Desktop (System Unit) vs Laptop</h2>
+
+<img src="Images/Flowchart report.png"
+     alt="Flowchart"
+     class="flowchart-img">
+
+</div>
+
+</section>
+
+<!-- Schematic -->
+
+<section id="schematic">
+
+<div class="content-box">
+
+<h2>Schematic Diagram: Desktop (System Unit) vs Laptop</h2>
+
+<img src="Images/Schematic report.png"
+     alt="System Unit vs Laptop Schematic"
+     class="schematic-img">
+
+
+</div>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("menuLinks").classList.toggle("active");
+}
+
+</script>
+
+</body>
+</html>
